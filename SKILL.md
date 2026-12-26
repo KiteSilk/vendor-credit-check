@@ -1,6 +1,6 @@
 ---
 name: vendor-credit-check
-version: 0.2.0
+version: 1.0.0
 description: |
   スタートアップ、AIサービス、クラウド／SaaSベンダーの公開主張を、一次記録で裏取りする
   OSINT 与信・デューデリジェンスのスキル。Orchestrator が役割別の調査役5つを並列に走らせ、
